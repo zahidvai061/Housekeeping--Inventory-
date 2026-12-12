@@ -1,0 +1,6 @@
+{
+  "name": "Housekeeping Store Management",
+  "description": "5-star hotel housekeeping store inventory, weekly stock counting, automated reporting, and historical tracking system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
